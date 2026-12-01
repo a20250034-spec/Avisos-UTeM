@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AvisosApp</string>
+    <string name="titulo_pantalla">Avisos UTeM</string>
+    <string name="estado_inicial">Listo</string>
+    <string name="btn_actualizar">Actualizar avisos</string>
+    <string name="btn_token">Ver token FCM</string>
+    <string name="btn_error">Provocar error (Logcat)</string>
+</resources>
