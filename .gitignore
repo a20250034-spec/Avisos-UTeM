@@ -1,0 +1,23 @@
+# ---- Seguridad: NUNCA subir llaves ni configuraciones privadas ----
+google-services.json
+.env
+*.keystore
+*.jks
+local.properties
+
+# ---- Python / Django ----
+__pycache__/
+*.pyc
+venv/
+.venv/
+db.sqlite3
+
+# ---- Android Studio / Gradle ----
+.gradle/
+build/
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/

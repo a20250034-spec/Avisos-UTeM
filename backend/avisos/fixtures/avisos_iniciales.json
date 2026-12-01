@@ -1,0 +1,5 @@
+[
+  {"model": "avisos.aviso", "pk": 1, "fields": {"titulo": "Clase cancelada", "mensaje": "Hoy no hay sesión de laboratorio.", "fecha": "2026-11-23T08:00:00-06:00"}},
+  {"model": "avisos.aviso", "pk": 2, "fields": {"titulo": "Entrega Unidad III", "mensaje": "Sube a Classroom el enlace del repositorio, la evidencia de la app y el reporte técnico.", "fecha": "2026-11-24T08:20:00-06:00"}},
+  {"model": "avisos.aviso", "pk": 3, "fields": {"titulo": "Asesoría", "mensaje": "El jueves a las 12:05 hay asesoría para dudas de Firebase.", "fecha": "2026-11-25T12:05:00-06:00"}}
+]
